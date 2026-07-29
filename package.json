@@ -1,0 +1,48 @@
+{
+  "name": "seo-indexer",
+  "version": "1.0.0",
+  "description": "High-performance, multi-engine SEO indexing CLI tool. Automatically submits URLs from your sitemaps to Google, Bing, and Yandex for faster crawling and indexing.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [
+    "seo",
+    "indexing",
+    "google-indexing-api",
+    "bing",
+    "yandex",
+    "indexnow",
+    "sitemap",
+    "search-engine",
+    "webmaster",
+    "cli",
+    "crawler"
+  ],
+  "author": "kilicdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kilicdev/seo-indexer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kilicdev/seo-indexer/issues"
+  },
+  "homepage": "https://github.com/kilicdev/seo-indexer#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "better-sqlite3": "^13.0.1",
+    "chalk": "^5.3.0",
+    "cli-progress": "^3.12.0",
+    "fast-xml-parser": "^5.10.1",
+    "googleapis": "^133.0.0",
+    "inquirer": "^14.0.2",
+    "ora": "^9.4.1",
+    "p-limit": "^7.3.1"
+  }
+}
